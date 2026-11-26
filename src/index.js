@@ -1,2 +1,2 @@
-console.log("index.js");
-console.log("version 5");
+console.log("index.js dfgh");
+console.log("version 3 restored");
